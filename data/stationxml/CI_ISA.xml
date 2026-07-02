@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>ANSS Station Information System</Source>
+  <Sender>ANSS Station Information System</Sender>
+  <Module/>
+  <ModuleURI/>
+  <Created>2025-04-17T18:39:36.000000Z</Created>
+  <Network code="CI" startDate="1926-01-01T00:00:00.000000Z">
+    <Description>Southern California Seismic Network</Description>
+    <TotalNumberStations>831</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="ISA" startDate="1946-03-16T00:00:00.000000Z">
+      <Latitude unit="DEGREES">35.66278</Latitude>
+      <Longitude unit="DEGREES">-118.47403</Longitude>
+      <Elevation>873.0</Elevation>
+      <Site>
+        <Name>Isabella</Name>
+        <Description>Lake Isabella, Hwy 155</Description>
+        <Town>Lake Isabella</Town>
+        <Region>CA</Region>
+        <Country>USA</Country>
+      </Site>
+      <Operator>
+        <Agency>SCSN-CA</Agency>
+        <WebSite/>
+      </Operator>
+      <CreationDate>1946-03-16T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>785</TotalNumberChannels>
+      <SelectedNumberChannels>785</SelectedNumberChannels>
+    </Station>
+  </Network>
+</FDSNStationXML>

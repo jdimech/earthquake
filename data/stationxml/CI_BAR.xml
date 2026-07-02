@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>ANSS Station Information System</Source>
+  <Sender>ANSS Station Information System</Sender>
+  <Module/>
+  <ModuleURI/>
+  <Created>2025-12-18T20:06:44.027929Z</Created>
+  <Network code="CI" startDate="1926-01-01T00:00:00.000000Z" sourceID="CI">
+    <Description>Southern California Seismic Network</Description>
+    <TotalNumberStations>831</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="BAR" startDate="1932-09-04T00:00:00.000000Z">
+      <Latitude unit="DEGREES">32.68005</Latitude>
+      <Longitude unit="DEGREES">-116.67215</Longitude>
+      <Elevation>529.0</Elevation>
+      <Site>
+        <Name>Barrett</Name>
+        <Description>Barrett, San Diego County</Description>
+        <Town>Jamul</Town>
+        <Region>CA</Region>
+        <Country>USA</Country>
+      </Site>
+      <Operator>
+        <Agency>SCSN-CA</Agency>
+        <WebSite/>
+      </Operator>
+      <CreationDate>1932-09-04T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>468</TotalNumberChannels>
+      <SelectedNumberChannels>468</SelectedNumberChannels>
+    </Station>
+  </Network>
+</FDSNStationXML>

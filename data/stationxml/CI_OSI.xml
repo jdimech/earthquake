@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>ANSS Station Information System</Source>
+  <Sender>ANSS Station Information System</Sender>
+  <Module/>
+  <ModuleURI/>
+  <Created>2025-06-25T19:47:39.000000Z</Created>
+  <Network code="CI" startDate="1926-01-01T00:00:00.000000Z">
+    <Description>Southern California Seismic Network</Description>
+    <TotalNumberStations>831</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="OSI" startDate="1995-06-28T00:00:00.000000Z">
+      <Latitude unit="DEGREES">34.6145</Latitude>
+      <Longitude unit="DEGREES">-118.7235</Longitude>
+      <Elevation>718.0</Elevation>
+      <Site>
+        <Name>Osito Audit: Castaic Lake</Name>
+        <Description>near Castaic, I-5 and Osito Canyon</Description>
+        <Town>Castaic</Town>
+        <Region>CA</Region>
+        <Country>USA</Country>
+      </Site>
+      <Operator>
+        <Agency>SCSN-CA</Agency>
+        <WebSite/>
+      </Operator>
+      <CreationDate>1995-06-28T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>288</TotalNumberChannels>
+      <SelectedNumberChannels>288</SelectedNumberChannels>
+    </Station>
+  </Network>
+</FDSNStationXML>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>ANSS Station Information System</Source>
+  <Sender>ANSS Station Information System</Sender>
+  <Module/>
+  <ModuleURI/>
+  <Created>2024-10-10T18:34:36.000000Z</Created>
+  <Network code="CI" startDate="1926-01-01T00:00:00.000000Z">
+    <Description>Southern California Seismic Network</Description>
+    <TotalNumberStations>812</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="VTV" startDate="1993-04-14T00:00:00.000000Z">
+      <Latitude unit="DEGREES">34.56065</Latitude>
+      <Longitude unit="DEGREES">-117.3296</Longitude>
+      <Elevation>843.0</Elevation>
+      <Site>
+        <Name>Victorville</Name>
+        <Description>Victorville, Airbase Rd.</Description>
+        <Town>Victorville</Town>
+        <Region>CA</Region>
+        <Country>USA</Country>
+      </Site>
+      <Operator>
+        <Agency>SCSN-CA</Agency>
+        <WebSite/>
+      </Operator>
+      <CreationDate>1993-04-14T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>363</TotalNumberChannels>
+      <SelectedNumberChannels>363</SelectedNumberChannels>
+    </Station>
+  </Network>
+</FDSNStationXML>

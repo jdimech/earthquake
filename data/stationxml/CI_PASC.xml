@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>ANSS Station Information System</Source>
+  <Sender>ANSS Station Information System</Sender>
+  <Module/>
+  <ModuleURI/>
+  <Created>2026-05-08T21:49:48.204555Z</Created>
+  <Network code="CI" startDate="1926-01-01T00:00:00.000000Z" sourceID="CI">
+    <Description>Southern California Seismic Network</Description>
+    <TotalNumberStations>833</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="PASC" startDate="2006-10-05T00:00:00.000000Z">
+      <Latitude unit="DEGREES">34.17141</Latitude>
+      <Longitude unit="DEGREES">-118.18523</Longitude>
+      <Elevation>341.0</Elevation>
+      <Site>
+        <Name>Art Center College of Design (GSN-affiliate)</Name>
+        <Description>1342 Carnarvon Dr., Pasadena CA</Description>
+        <Town>Pasadena</Town>
+        <Region>CA</Region>
+        <Country>USA</Country>
+      </Site>
+      <Operator>
+        <Agency>SCSN-CA</Agency>
+        <WebSite/>
+      </Operator>
+      <CreationDate>2006-10-05T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>478</TotalNumberChannels>
+      <SelectedNumberChannels>478</SelectedNumberChannels>
+    </Station>
+  </Network>
+</FDSNStationXML>

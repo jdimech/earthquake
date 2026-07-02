@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>ANSS Station Information System</Source>
+  <Sender>ANSS Station Information System</Sender>
+  <Module/>
+  <ModuleURI/>
+  <Created>2024-10-08T16:36:39.000000Z</Created>
+  <Network code="CI" startDate="1926-01-01T00:00:00.000000Z">
+    <Description>Southern California Seismic Network</Description>
+    <TotalNumberStations>812</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="MWC" startDate="1928-04-23T00:00:00.000000Z">
+      <Latitude unit="DEGREES">34.22362</Latitude>
+      <Longitude unit="DEGREES">-118.05832</Longitude>
+      <Elevation>1725.0</Elevation>
+      <Site>
+        <Name>Mount Wilson Obsv</Name>
+        <Description>Altadena, Mt. Wilson</Description>
+        <Town>Altadena</Town>
+        <Region>CA</Region>
+        <Country>USA</Country>
+      </Site>
+      <Operator>
+        <Agency>SCSN-CA</Agency>
+        <WebSite/>
+      </Operator>
+      <CreationDate>1928-04-23T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>219</TotalNumberChannels>
+      <SelectedNumberChannels>219</SelectedNumberChannels>
+    </Station>
+  </Network>
+</FDSNStationXML>

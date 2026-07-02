@@ -1,0 +1,12 @@
+{
+  "event_id": "2021p169083",
+  "agency": "GeoNet (NZ) benchmark dataset",
+  "method": "LOCSAT",
+  "earth_model": "iasp91",
+  "origin_time": "2021-03-04 13:27:35.223606+00:00",
+  "latitude": -37.40475845,
+  "longitude": 179.9621277,
+  "depth_km": 33.0,
+  "magnitude": 7.24,
+  "magnitude_type": "M"
+}

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>ANSS Station Information System</Source>
+  <Sender>ANSS Station Information System</Sender>
+  <Module/>
+  <ModuleURI/>
+  <Created>2024-10-03T16:43:33.000000Z</Created>
+  <Network code="CI" startDate="1926-01-01T00:00:00.000000Z">
+    <Description>Southern California Seismic Network</Description>
+    <TotalNumberStations>812</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="DGR" startDate="1993-06-22T00:00:00.000000Z">
+      <Latitude unit="DEGREES">33.65001</Latitude>
+      <Longitude unit="DEGREES">-117.00947</Longitude>
+      <Elevation>650.0</Elevation>
+      <Site>
+        <Name>Domenigoni</Name>
+        <Description>Winchester, Rawson Rd &amp; Crown Valley Rd</Description>
+        <Town>Winchester</Town>
+        <Region>CA</Region>
+        <Country>USA</Country>
+      </Site>
+      <Operator>
+        <Agency>SCSN-CA</Agency>
+        <WebSite/>
+      </Operator>
+      <CreationDate>1993-06-22T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>407</TotalNumberChannels>
+      <SelectedNumberChannels>407</SelectedNumberChannels>
+    </Station>
+  </Network>
+</FDSNStationXML>

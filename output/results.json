@@ -1,0 +1,602 @@
+{
+  "reference": {
+    "event_id": "2021p169083",
+    "agency": "GeoNet (NZ) benchmark dataset",
+    "method": "LOCSAT",
+    "earth_model": "iasp91",
+    "origin_time": "2021-03-04 13:27:35.223606+00:00",
+    "latitude": -37.40475845,
+    "longitude": 179.9621277,
+    "depth_km": 33.0,
+    "magnitude": 7.24,
+    "magnitude_type": "M"
+  },
+  "initial_guess": {
+    "latitude": -36.40475845,
+    "longitude": 181.16212769999998,
+    "depth_km": 15.0
+  },
+  "picks": [
+    {
+      "station": "CI.BAR",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 91.37,
+      "time": "2021-03-04T13:40:45.144500Z",
+      "snr_db": 25.4,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "CI.DGR",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 91.85,
+      "time": "2021-03-04T13:40:47.319500Z",
+      "snr_db": 25.6,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "CI.ISA",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 92.42,
+      "time": "2021-03-04T13:40:49.819500Z",
+      "snr_db": 26.5,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "CI.MWC",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 91.64,
+      "time": "2021-03-04T13:40:46.194500Z",
+      "snr_db": 22.8,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "CI.OSI",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 91.53,
+      "time": "2021-03-04T13:40:45.269500Z",
+      "snr_db": 24.5,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "CI.PASC",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 91.53,
+      "time": "2021-03-04T13:40:47.169500Z",
+      "snr_db": 8.4,
+      "sigma_s": 0.85
+    },
+    {
+      "station": "CI.RPV",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 91.1,
+      "time": "2021-03-04T13:40:43.694500Z",
+      "snr_db": 20.3,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "CI.SBC",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 90.84,
+      "time": "2021-03-04T13:40:42.644500Z",
+      "snr_db": 13.2,
+      "sigma_s": 0.81
+    },
+    {
+      "station": "CI.SVD",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 92.12,
+      "time": "2021-03-04T13:40:48.719500Z",
+      "snr_db": 23.1,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "CI.TIN",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 93.55,
+      "time": "2021-03-04T13:40:53.994500Z",
+      "snr_db": 19.8,
+      "sigma_s": 0.81
+    },
+    {
+      "station": "CI.VTV",
+      "phase": "P",
+      "channel": "BHZ",
+      "distance_deg": 92.31,
+      "time": "2021-03-04T13:40:48.644500Z",
+      "snr_db": 24.5,
+      "sigma_s": 0.8
+    },
+    {
+      "station": "NZ.BFZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 4.37,
+      "time": "2021-03-04T13:28:35.728399Z",
+      "snr_db": 43.3,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.BFZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 4.37,
+      "time": "2021-03-04T13:29:27.850000Z",
+      "snr_db": 9.6,
+      "sigma_s": 0.67
+    },
+    {
+      "station": "NZ.BKZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 3.25,
+      "time": "2021-03-04T13:28:15.658394Z",
+      "snr_db": 7.3,
+      "sigma_s": 0.76
+    },
+    {
+      "station": "NZ.BKZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 3.25,
+      "time": "2021-03-04T13:29:00.609539Z",
+      "snr_db": 12.9,
+      "sigma_s": 0.52
+    },
+    {
+      "station": "NZ.CTZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 6.84,
+      "time": "2021-03-04T13:29:25.168400Z",
+      "snr_db": 8.4,
+      "sigma_s": 0.76
+    },
+    {
+      "station": "NZ.CTZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 6.84,
+      "time": "2021-03-04T13:30:25.214545Z",
+      "snr_db": 8.8,
+      "sigma_s": 0.67
+    },
+    {
+      "station": "NZ.DCZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 12.53,
+      "time": "2021-03-04T13:30:28.763137Z",
+      "snr_db": 11.9,
+      "sigma_s": 0.76
+    },
+    {
+      "station": "NZ.ECLS",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 1.16,
+      "time": "2021-03-04T13:27:55.780000Z",
+      "snr_db": 51.3,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.HAZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 1.77,
+      "time": "2021-03-04T13:28:03.365000Z",
+      "snr_db": 47.5,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.JCZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 10.78,
+      "time": "2021-03-04T13:30:03.493130Z",
+      "snr_db": 14.4,
+      "sigma_s": 0.71
+    },
+    {
+      "station": "NZ.KHZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 7.03,
+      "time": "2021-03-04T13:29:10.438397Z",
+      "snr_db": 28.3,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.KHZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 7.03,
+      "time": "2021-03-04T13:30:26.829542Z",
+      "snr_db": 8.1,
+      "sigma_s": 0.67
+    },
+    {
+      "station": "NZ.KNZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 2.42,
+      "time": "2021-03-04T13:28:11.460000Z",
+      "snr_db": 46.0,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.LBZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 10.16,
+      "time": "2021-03-04T13:29:54.733130Z",
+      "snr_db": 26.1,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.MSZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 11.62,
+      "time": "2021-03-04T13:30:15.902699Z",
+      "snr_db": 15.3,
+      "sigma_s": 0.71
+    },
+    {
+      "station": "NZ.MWZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 2.14,
+      "time": "2021-03-04T13:28:07.985000Z",
+      "snr_db": 38.0,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.MWZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 2.14,
+      "time": "2021-03-04T13:28:33.265000Z",
+      "snr_db": 12.2,
+      "sigma_s": 0.52
+    },
+    {
+      "station": "NZ.MXZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 1.33,
+      "time": "2021-03-04T13:27:57.010000Z",
+      "snr_db": 53.2,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.NNZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 6.37,
+      "time": "2021-03-04T13:29:03.578394Z",
+      "snr_db": 21.7,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.NNZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 6.37,
+      "time": "2021-03-04T13:30:13.845000Z",
+      "snr_db": 8.8,
+      "sigma_s": 0.67
+    },
+    {
+      "station": "NZ.ODZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 10.36,
+      "time": "2021-03-04T13:29:56.748402Z",
+      "snr_db": 18.8,
+      "sigma_s": 0.71
+    },
+    {
+      "station": "NZ.PUZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 1.51,
+      "time": "2021-03-04T13:27:59.640000Z",
+      "snr_db": 54.7,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.PXZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 3.57,
+      "time": "2021-03-04T13:28:26.163165Z",
+      "snr_db": 44.6,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.PYZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 13.21,
+      "time": "2021-03-04T13:30:38.753221Z",
+      "snr_db": 16.7,
+      "sigma_s": 0.71
+    },
+    {
+      "station": "NZ.RIZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 8.33,
+      "time": "2021-03-04T13:29:31.083126Z",
+      "snr_db": 8.4,
+      "sigma_s": 0.76
+    },
+    {
+      "station": "NZ.RTZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 2.65,
+      "time": "2021-03-04T13:28:15.745000Z",
+      "snr_db": 39.9,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.RTZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 2.65,
+      "time": "2021-03-04T13:28:47.670000Z",
+      "snr_db": 11.9,
+      "sigma_s": 0.67
+    },
+    {
+      "station": "NZ.RUGZ",
+      "phase": "P",
+      "channel": "EHZ",
+      "distance_deg": 1.9,
+      "time": null,
+      "snr_db": null,
+      "sigma_s": null
+    },
+    {
+      "station": "NZ.TBAS",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 1.63,
+      "time": "2021-03-04T13:27:57.015000Z",
+      "snr_db": 22.8,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.TDHS",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 1.29,
+      "time": "2021-03-04T13:28:01.027815Z",
+      "snr_db": 36.4,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.TSZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 4.1,
+      "time": "2021-03-04T13:28:33.383130Z",
+      "snr_db": 33.7,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.TSZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 4.1,
+      "time": "2021-03-04T13:29:18.840000Z",
+      "snr_db": 8.3,
+      "sigma_s": 0.67
+    },
+    {
+      "station": "NZ.TUZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 11.51,
+      "time": "2021-03-04T13:30:13.348393Z",
+      "snr_db": 22.0,
+      "sigma_s": 0.7
+    },
+    {
+      "station": "NZ.URZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 2.41,
+      "time": "2021-03-04T13:28:12.660000Z",
+      "snr_db": 38.9,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.URZ",
+      "phase": "S",
+      "channel": "HN",
+      "distance_deg": 2.41,
+      "time": "2021-03-04T13:28:40.615000Z",
+      "snr_db": 12.2,
+      "sigma_s": 0.52
+    },
+    {
+      "station": "NZ.WHZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 12.34,
+      "time": "2021-03-04T13:30:23.743126Z",
+      "snr_db": 16.7,
+      "sigma_s": 0.71
+    },
+    {
+      "station": "NZ.WIZ",
+      "phase": "P",
+      "channel": "HHZ",
+      "distance_deg": 2.21,
+      "time": "2021-03-04T13:28:09.453141Z",
+      "snr_db": 39.7,
+      "sigma_s": 0.3
+    },
+    {
+      "station": "NZ.WMGZ",
+      "phase": "P",
+      "channel": "HNZ",
+      "distance_deg": 1.3,
+      "time": "2021-03-04T13:27:56.960006Z",
+      "snr_db": 53.1,
+      "sigma_s": 0.3
+    }
+  ],
+  "solutions": {
+    "local+regional": {
+      "latitude": -37.6617,
+      "longitude": -179.8118,
+      "depth_km": 33.0,
+      "depth_fixed": true,
+      "origin_time": "2021-03-04T13:27:33.235989Z",
+      "rms_s": 3.646,
+      "wrms": 0.826,
+      "n_picks": 37,
+      "iterations": 25,
+      "converged": true,
+      "azimuthal_gap_deg": 148.1,
+      "epicentre_misfit_vs_reference_km": 34.8,
+      "formal_errors_km": {
+        "lat": 2.2,
+        "lon": 2.4,
+        "depth": null
+      },
+      "station_terms_s": {}
+    },
+    "teleseismic": {
+      "latitude": -43.3476,
+      "longitude": 165.3235,
+      "depth_km": 33.0,
+      "depth_fixed": true,
+      "origin_time": "2021-03-04T13:26:46.306605Z",
+      "rms_s": 0.54,
+      "wrms": 0.477,
+      "n_picks": 11,
+      "iterations": 30,
+      "converged": false,
+      "azimuthal_gap_deg": 355.8,
+      "epicentre_misfit_vs_reference_km": 1405.0,
+      "formal_errors_km": {
+        "lat": 6748.8,
+        "lon": 9985.8,
+        "depth": null
+      },
+      "station_terms_s": {}
+    },
+    "combined": {
+      "latitude": -37.6516,
+      "longitude": -179.8128,
+      "depth_km": 33.0,
+      "depth_fixed": true,
+      "origin_time": "2021-03-04T13:27:33.195954Z",
+      "rms_s": 3.203,
+      "wrms": 0.791,
+      "n_picks": 48,
+      "iterations": 24,
+      "converged": true,
+      "azimuthal_gap_deg": 110.4,
+      "epicentre_misfit_vs_reference_km": 33.9,
+      "formal_errors_km": {
+        "lat": 2.1,
+        "lon": 2.3,
+        "depth": null
+      },
+      "station_terms_s": {
+        "CI": 8.94
+      }
+    },
+    "combined (free depth)": {
+      "latitude": -37.4805,
+      "longitude": -179.976,
+      "depth_km": 105.1,
+      "depth_fixed": false,
+      "origin_time": "2021-03-04T13:27:32.956170Z",
+      "rms_s": 2.811,
+      "wrms": 0.672,
+      "n_picks": 48,
+      "iterations": 18,
+      "converged": true,
+      "azimuthal_gap_deg": 109.9,
+      "epicentre_misfit_vs_reference_km": 10.0,
+      "formal_errors_km": {
+        "lat": 1.5,
+        "lon": 1.6,
+        "depth": 2.9
+      },
+      "station_terms_s": {
+        "CI": 17.77
+      }
+    }
+  },
+  "depth_search": [
+    {
+      "depth_km": 5,
+      "wrms_s": 0.808
+    },
+    {
+      "depth_km": 15,
+      "wrms_s": 0.768
+    },
+    {
+      "depth_km": 25,
+      "wrms_s": 0.771
+    },
+    {
+      "depth_km": 35,
+      "wrms_s": 0.793
+    },
+    {
+      "depth_km": 45,
+      "wrms_s": 0.778
+    },
+    {
+      "depth_km": 55,
+      "wrms_s": 0.727
+    },
+    {
+      "depth_km": 65,
+      "wrms_s": 0.704
+    },
+    {
+      "depth_km": 75,
+      "wrms_s": 0.703
+    },
+    {
+      "depth_km": 85,
+      "wrms_s": 0.681
+    },
+    {
+      "depth_km": 95,
+      "wrms_s": 0.673
+    },
+    {
+      "depth_km": 105,
+      "wrms_s": 0.672
+    },
+    {
+      "depth_km": 115,
+      "wrms_s": 0.69
+    },
+    {
+      "depth_km": 125,
+      "wrms_s": 0.734
+    }
+  ]
+}
